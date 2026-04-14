@@ -4,14 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kimin sivu</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!--HTML-workshop task 1-->
+    <!--CSS fundamentals: task flow found in style.css comments-->
     <h1>Tervetuloa Kimin sivulle!</h1>
     <p>Tämä on tekstikappale</p>
     <img src="tohtorisykero.png" alt="Tohtori Sykerö" />
 
-    <!--HTML-workshop task 2-->
     <h2>Suosikki harrastukseni</h2>
     <ol>
       <li>Kuntosali</li>
@@ -26,10 +26,13 @@
       <li>PHP</li>
     </ul>
 
-    <!--HTML-workshop task 3-->
     <a href="https://www.laurea.fi">Opiskelen täällä</a>
 
-    <!--HTML-workshop task 4-->
+    <div class="content-box">
+      <h3>Näyteotsikko</h3>
+      <p>Tämä on näytekappale div-elementin sisällä.</p>
+    </div>
+
     <table>
       <tr>
         <th>Lempiruoka</th>
@@ -56,7 +59,5 @@
       <input type="email" id="email" name="email" /><br /><br />
       <input type="submit" value="Lähetä" />
     </form>
-
-    <!--HTML-workshop task 5: No errors on validation-->
   </body>
 </html>
